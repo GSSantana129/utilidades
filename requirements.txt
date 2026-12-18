@@ -1,0 +1,9 @@
+customtkinter
+tkinterdnd2
+requests
+yt-dlp[default]
+deno
+imageio-ffmpeg
+pillow
+pillow-heif
+pypdfium2

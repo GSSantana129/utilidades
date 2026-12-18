@@ -1,0 +1,10 @@
+# Configuração local (contém a chave da iLoveAPI)
+config.json
+
+# Ambiente e gerados
+.venv/
+__pycache__/
+*.pyc
+bin/
+dist/
+error.log
